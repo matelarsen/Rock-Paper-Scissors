@@ -23,12 +23,52 @@
             }
         }
         function getHumanChoice(){
-            return window.prompt("Type your choice (rock, paper, scissors)", "");
+            let choice = window.prompt("Type your choice (rock, paper, scissors)", "");
+            return choice.toLowerCase();
         }
 
-        let computerChoice = getComputerChoice();
-        let humanChoice = getHumanChoice();
-        
+        function playRound( humanChoice, computerChoice){
+            if ( humanChoice == computerChoice ) {
+                return;
+            }
+            switch (humanChoice){
+                case "rock":
+                    if( computerChoice == "paper"){
+                    computerScore++;
+                    }
+                    else {
+                        humanScore++;
+                    }
+                    break;
+                case "paper":
+                    if( computerChoice == "scissors"){
+                        computerScore++;
+                    }
+                    else {
+                        humanScore++;
+                    }
+                    break;
+                case "scissors":
+                    if( computerChoice == "scissors"){
+                        computerScore++;
+                    }
+                    else {
+                        humanScore++;
+                    }
+                    break;
+            }
+            return;
+        }
+
+        const computerChoice = getComputerChoice();
+        const humanChoice = getHumanChoice();
+        let humanScore = 0;
+        let computerScore = 0;
+        playRound(humanChoice,computerChoice);
+        console.log(`HumanChoice: ${humanChoice} 
+ComputerChoice: ${computerChoice}`);
+        console.log(`HumanScore: ${humanScore} 
+ComputerScore: ${computerScore}`);
     </script>
 
 
