@@ -6,6 +6,7 @@
     <title>Document</title>
 </head>
 <body>
+
     <script>
         function getComputerChoice(){
             let number = Math.floor(Math.random() *  3) ;
@@ -21,7 +22,15 @@
                 break;
             }
         }
-        console.log(getComputerChoice());
+        function getHumanChoice(){
+            return window.prompt("Type your choice (rock, paper, scissors)", "");
+        }
+
+        let computerChoice = getComputerChoice();
+        let humanChoice = getHumanChoice();
+        
     </script>
+
+
 </body>
 </html>
