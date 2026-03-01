@@ -60,15 +60,25 @@
             return;
         }
 
-        const computerChoice = getComputerChoice();
-        const humanChoice = getHumanChoice();
         let humanScore = 0;
         let computerScore = 0;
-        playRound(humanChoice,computerChoice);
-        console.log(`HumanChoice: ${humanChoice} 
+
+        function playGame(rounds){
+            console.log("Welcome to the Rock-Paper-Scissors!");
+
+
+            for(i=0;i<rounds;i++){
+                const computerChoice = getComputerChoice();
+                const humanChoice = getHumanChoice();
+                playRound(humanChoice,computerChoice);
+                console.log(`HumanChoice: ${humanChoice} 
 ComputerChoice: ${computerChoice}`);
-        console.log(`HumanScore: ${humanScore} 
+                console.log(`HumanScore: ${humanScore} 
 ComputerScore: ${computerScore}`);
+            }
+        }
+
+        playGame(5);
     </script>
 
 
