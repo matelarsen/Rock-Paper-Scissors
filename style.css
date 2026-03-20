@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    flex-direction: column;
+    height: 98vh;
+    flex: 1;
+}
+ul {
+    list-style-type: none;
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    width: 80px;
+    gap:16px;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    flex:1;
+}
+.center,.content{
+    flex:1;
+}
+.center {
+    justify-content: flex-start;
+    flex-direction: column;
+    display: flex;
+}
+button {
+    font-family: 'Times New Roman', Times, serif;
+    height: 40px;
+    width: 80px;
+    border-radius: 5px;
+}
+
+#rock {
+    background-color: rgb(97, 97, 97);
+
+}
+#scissors {
+    background-color: rgba(198, 199, 198, 0.993);
+}
+#play {
+    background-color: rgb(143, 228, 143);
+}
+.header {
+    justify-content: center;
+    font-weight: 900;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+}
+
+.footer{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}

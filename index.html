@@ -3,84 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
+    <div class="header">ROCK PAPER SCISSORS GAME</div>
+    <div class="content">
+        <ul id="list">
+            <button id="rock"> Rock </button>
+            <button id="paper"> Paper </button>
+            <button id="scissors"> Scissors </button>
+            <button id="play"> Play Round</button>
+        </ul>
+    <div class="center">
+        <span id="text">  </span>
+        <span id="result"> </span>
+    </div>
 
-    <script>
-        function getComputerChoice(){
-            let number = Math.floor(Math.random() *  3) ;
-            switch (number){
-                case 0:
-                    return "rock";
-                    break;
-                case 1:
-                    return "paper";
-                    break;
-                case 2:
-                    return "scissors";
-                break;
-            }
-        }
-        function getHumanChoice(){
-            let choice = window.prompt("Type your choice (rock, paper, scissors)", "");
-            return choice.toLowerCase();
-        }
-
-        function playRound( humanChoice, computerChoice){
-            if ( humanChoice == computerChoice ) {
-                return;
-            }
-            switch (humanChoice){
-                case "rock":
-                    if( computerChoice == "paper"){
-                    computerScore++;
-                    }
-                    else {
-                        humanScore++;
-                    }
-                    break;
-                case "paper":
-                    if( computerChoice == "scissors"){
-                        computerScore++;
-                    }
-                    else {
-                        humanScore++;
-                    }
-                    break;
-                case "scissors":
-                    if( computerChoice == "scissors"){
-                        computerScore++;
-                    }
-                    else {
-                        humanScore++;
-                    }
-                    break;
-            }
-            return;
-        }
-
-        let humanScore = 0;
-        let computerScore = 0;
-
-        function playGame(rounds){
-            console.log("Welcome to the Rock-Paper-Scissors!");
-
-
-            for(i=0;i<rounds;i++){
-                const computerChoice = getComputerChoice();
-                const humanChoice = getHumanChoice();
-                playRound(humanChoice,computerChoice);
-                console.log(`HumanChoice: ${humanChoice} 
-ComputerChoice: ${computerChoice}`);
-                console.log(`HumanScore: ${humanScore} 
-ComputerScore: ${computerScore}`);
-            }
-        }
-
-        playGame(5);
+    <script src="javascripts.js">
     </script>
-
-
+    </div>
+    <div class="footer">Author - Mateo Larsen</div>
 </body>
 </html>
